@@ -24,3 +24,9 @@ export type DimensionId = (typeof dimensions)[number]["id"];
 
 export const fixtureFiles = ["applicants.csv", "hired.csv", "identities.csv"] as const;
 export type FixtureFile = (typeof fixtureFiles)[number];
+
+export const roundAssetFiles = ["audit.json", "profiles.json", ...fixtureFiles] as const;
+
+export function roundAssetPath(round: RoundId, file: (typeof roundAssetFiles)[number]) {
+  return "/data/" + round + "/" + file;
+}

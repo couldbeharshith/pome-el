@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import ApplicantExplorer from "./applicant-explorer";
 import type { AuditResult, Comparison } from "../lib/audit";
-import { defaultRound, fixtureFiles, role, rounds, type DimensionId, type RoundId } from "../lib/rounds";
+import { defaultRound, fixtureFiles, role, roundAssetPath, rounds, type DimensionId, type RoundId } from "../lib/rounds";
 
 const preferredDimension: Record<RoundId, DimensionId> = {
   control: "gender",
@@ -81,7 +81,7 @@ export default function Dashboard({ initialResult }: { initialResult: AuditResul
     setLoading(true);
     setFailed(false);
     try {
-      const response = await fetch("/api/rounds/" + id, { signal: request.signal });
+      const response = await fetch(roundAssetPath(id, "audit.json"), { signal: request.signal });
       if (!response.ok) throw new Error("Audit request failed");
       const audit: AuditResult = await response.json();
       if (!request.signal.aborted) setResult(audit);
@@ -124,7 +124,7 @@ export default function Dashboard({ initialResult }: { initialResult: AuditResul
           </nav>
           <div className="sources">
             <p className="side-label"><ArrowDownToLine size={16} /> Round data</p>
-            {fixtureFiles.map((file, index) => <a key={file} href={"/api/rounds/" + round + "/" + file}>
+            {fixtureFiles.map((file, index) => <a key={file} href={roundAssetPath(round, file)} download={"fairhire-" + round + "-" + file}>
               <span>{fileLabels[index]}</span><span className="csv-tag">CSV</span>
             </a>)}
           </div>
@@ -140,7 +140,7 @@ export default function Dashboard({ initialResult }: { initialResult: AuditResul
               onClick={() => setExplorer({})}><Users size={17} /> Explore applicants</button>
           </div>
 
-          {loading && <p className="audit-state" role="status">Running the {active.label.toLowerCase()} audit…</p>}
+          {loading && <p className="audit-state" role="status">Loading the {active.label.toLowerCase()} audit…</p>}
           {failed && <div className="audit-state" role="alert">The audit could not be loaded.{" "}
             <button type="button" onClick={() => void chooseRound(round)}>Retry audit</button>
           </div>}

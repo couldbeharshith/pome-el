@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "bun --bun next dev",
     "build": "bun --bun next build",
-    "start": "bun --bun next start",
+    "start": "bun scripts/preview-static.mjs",
     "typecheck": "bun --bun tsc --noEmit",
     "test": "bun test lib",
     "fixtures": "bun scripts/build-fixtures.mjs",

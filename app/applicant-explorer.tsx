@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { ArrowRight, Search, Users, X } from "lucide-react";
 import { applicantStages, type ApplicantProfile, type ApplicantStage } from "../lib/applicants";
-import type { RoundId } from "../lib/rounds";
+import { roundAssetPath, type RoundId } from "../lib/rounds";
 
 const stageLabels = Object.fromEntries(applicantStages.map(({ id, label }) => [id, label]));
 const stageColors: Record<ApplicantStage, string> = {
@@ -99,7 +99,7 @@ export default function ApplicantExplorer({ round, label, initialSurname, onClos
     const request = new AbortController();
     async function readProfiles() {
       try {
-        const response = await fetch("/api/rounds/" + round + "/profiles", { signal: request.signal });
+        const response = await fetch(roundAssetPath(round, "profiles.json"), { signal: request.signal });
         if (!response.ok) throw new Error("Profile request failed.");
         const profiles: ApplicantProfile[] = await response.json();
         profiles.sort((a, b) => b.applied.localeCompare(a.applied) || a.name.localeCompare(b.name));
