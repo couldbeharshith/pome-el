@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+*.tsbuildinfo
+next-env.d.ts
+/playwright-report/
+/test-results/
+/temp/
+/FairHire_survey_125.csv
+/FairHire_Analysis.ipynb
+.ipynb_checkpoints/

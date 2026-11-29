@@ -1,0 +1,238 @@
+application_id,role,gender,home_region,home_city,self_reported_ethnicity,age_years,height_cm,experience_months,education,previous_industry,previous_role,applied_date,qualification_score,work_sample_score,interview_score,qualification_band,furthest_stage,surname_audit_group,hired
+FH-1-207,Operations Management Associate,Woman,North,Lucknow,Punjabi,26,152,33,BA Economics,Logistics,Quality Analyst,2026-04-18,66,61,63,Proficient,Interview,Gupta,false
+FH-1-071,Operations Management Associate,Man,East,Kolkata,Hindi-speaking,33,179,62,MBA / PGDM,Financial services,Operations Coordinator,2026-04-06,70,65,68,Proficient,Hired,Agarwal,true
+FH-1-073,Operations Management Associate,Man,East,Kolkata,Malayali,23,189,20,BCom,Healthcare,Operations Coordinator,2026-04-30,76,85,55,Advanced,Interview,Sharma,false
+FH-1-213,Operations Management Associate,Woman,East,Ranchi,Punjabi,24,150,36,BBA,Hospitality,Quality Analyst,2026-04-08,62,61,61,Proficient,Interview,Kashyap,false
+FH-1-098,Operations Management Associate,Not disclosed,West,Nashik,Gujarati,34,176,76,BCom,Hospitality,Project Coordinator,2026-04-30,47,,,Foundation,Application,Gupta,false
+FH-1-183,Operations Management Associate,Woman,West,Surat,Gujarati,24,157,0,BBA,,,2026-04-05,62,67,86,Proficient,Hired,Sharma,true
+FH-1-077,Operations Management Associate,Woman,North,Delhi,Kannada,31,167,88,BBA,Hospitality,Team Lead,2026-04-14,65,,,Proficient,Application,Singh,false
+FH-1-079,Operations Management Associate,Man,North,Lucknow,Not disclosed,27,186,42,MBA / PGDM,Hospitality,Supply Chain Analyst,2026-04-10,93,93,56,Advanced,Offer,Singh,false
+FH-1-050,Operations Management Associate,Woman,North,Dehradun,Hindi-speaking,27,160,15,BA Economics,Logistics,Project Coordinator,2026-04-29,55,80,63,Foundation,Interview,Patel,false
+FH-1-158,Operations Management Associate,Man,North,Lucknow,Hindi-speaking,26,164,37,BA Economics,IT services,Quality Analyst,2026-04-09,80,32,58,Advanced,Interview,Singh,false
+FH-1-115,Operations Management Associate,Man,North,Lucknow,Hindi-speaking,21,171,0,BCom,,,2026-04-24,50,,,Foundation,Application,Gupta,false
+FH-1-097,Operations Management Associate,Woman,South,Hyderabad,Kannada,25,165,0,BE / BTech,,,2026-04-01,56,62,40,Foundation,Interview,Singh,false
+FH-1-119,Operations Management Associate,Man,East,Ranchi,Odia,27,166,38,BA Economics,Retail,Customer Operations Analyst,2026-04-09,67,75,61,Proficient,Interview,Iyer,false
+FH-1-211,Operations Management Associate,Woman,North,Delhi,Marathi,25,151,0,MBA / PGDM,,,2026-04-03,65,,,Proficient,Application,Gupta,false
+FH-1-044,Operations Management Associate,Man,West,Ahmedabad,Kannada,26,,47,BBA,Healthcare,Customer Operations Analyst,2026-04-23,59,45,77,Proficient,Interview,Sharma,false
+FH-1-112,Operations Management Associate,Man,South,Madurai,Punjabi,38,170,111,BBA,IT services,Operations Coordinator,2026-04-13,75,71,65,Advanced,Hired,Bhat,true
+FH-1-214,Operations Management Associate,Woman,North,Kanpur,Odia,25,175,48,BE / BTech,IT services,Process Associate,2026-04-10,85,80,65,Advanced,Hired,Subramanian,true
+FH-1-168,Operations Management Associate,Woman,West,Mumbai,Gujarati,27,171,42,BBA,Manufacturing,Operations Coordinator,2026-04-16,66,74,46,Proficient,Hired,Banerjee,true
+FH-1-057,Operations Management Associate,Man,North,Lucknow,Hindi-speaking,30,,76,BBA,Retail,Project Coordinator,2026-04-24,70,59,68,Proficient,Hired,Singh,true
+FH-1-138,Operations Management Associate,Man,West,Mumbai,Not disclosed,33,157,98,BCom,Hospitality,Operations Coordinator,2026-04-23,66,52,49,Proficient,Interview,Patel,false
+FH-1-030,Operations Management Associate,Woman,East,Ranchi,Hindi-speaking,26,156,43,BBA,IT services,Branch Executive,2026-04-08,69,65,74,Proficient,Hired,Chatterjee,true
+FH-1-145,Operations Management Associate,Woman,East,Patna,Bengali,26,158,51,BBA,Logistics,Customer Operations Analyst,2026-04-20,82,61,53,Advanced,Offer,Singh,false
+FH-1-052,Operations Management Associate,Man,North,Jaipur,Hindi-speaking,24,171,13,BCom,Hospitality,Operations Coordinator,2026-04-14,55,50,45,Foundation,Interview,Nair,false
+FH-1-102,Operations Management Associate,Woman,South,Mysuru,Tamil,30,157,22,BSc,Manufacturing,Branch Executive,2026-04-30,68,68,,Proficient,Work sample,Reddy,false
+FH-1-092,Operations Management Associate,Woman,South,Chennai,Punjabi,26,168,12,BE / BTech,Financial services,Branch Executive,2026-04-07,48,,,Foundation,Application,Sharma,false
+FH-1-226,Operations Management Associate,Woman,South,Bengaluru,Punjabi,27,162,12,BE / BTech,IT services,Customer Operations Analyst,2026-04-09,53,65,60,Foundation,Interview,Nair,false
+FH-1-029,Operations Management Associate,Not disclosed,North,Chandigarh,Not disclosed,28,169,42,BBA,Healthcare,Project Coordinator,2026-04-10,71,,,Proficient,Application,Singh,false
+FH-1-162,Operations Management Associate,Man,East,Bhubaneswar,Telugu,26,173,16,BE / BTech,IT services,Process Associate,2026-04-09,57,84,63,Foundation,Interview,Ahluwalia,false
+FH-1-191,Operations Management Associate,Woman,West,Pune,Multiple or other,27,166,46,BE / BTech,Financial services,Supply Chain Analyst,2026-04-16,71,75,90,Proficient,Hired,Gupta,true
+FH-1-192,Operations Management Associate,Man,South,Kochi,Tamil,36,172,106,BSc,IT services,Process Associate,2026-04-02,77,63,68,Advanced,Hired,Banerjee,true
+FH-1-031,Operations Management Associate,Man,East,Kolkata,Odia,27,170,0,MBA / PGDM,,,2026-04-02,60,39,,Proficient,Work sample,Patel,false
+FH-1-196,Operations Management Associate,Man,South,Kochi,Malayali,27,178,36,MBA / PGDM,Financial services,Project Coordinator,2026-04-21,99,78,79,Advanced,Offer,Singh,false
+FH-1-042,Operations Management Associate,Woman,North,Jaipur,Hindi-speaking,24,175,8,BSc,Hospitality,Branch Executive,2026-04-14,60,81,75,Proficient,Hired,Reddy,true
+FH-1-060,Operations Management Associate,Woman,South,Hyderabad,Not disclosed,28,157,58,MCom,IT services,Quality Analyst,2026-04-07,54,,,Foundation,Application,Prasad,false
+FH-1-093,Operations Management Associate,Woman,West,Surat,Gujarati,26,154,36,MBA / PGDM,Logistics,Quality Analyst,2026-04-29,92,82,77,Advanced,Hired,Subramanian,true
+FH-1-082,Operations Management Associate,Man,North,Noida,Gujarati,29,190,68,BCom,Logistics,Team Lead,2026-04-15,76,,,Advanced,Application,Sharma,false
+FH-1-118,Operations Management Associate,Woman,North,Chandigarh,Punjabi,22,158,0,BCom,,,2026-04-30,54,63,55,Foundation,Interview,Singh,false
+FH-1-170,Operations Management Associate,Woman,West,Pune,Punjabi,25,168,15,BA Economics,IT services,Operations Coordinator,2026-04-10,77,,,Advanced,Application,Patel,false
+FH-1-009,Operations Management Associate,Man,South,Chennai,Not disclosed,28,181,30,MBA / PGDM,Logistics,Operations Coordinator,2026-04-27,68,53,75,Proficient,Hired,Patel,true
+FH-1-103,Operations Management Associate,Man,North,Delhi,Telugu,29,162,26,MBA / PGDM,Retail,Customer Operations Analyst,2026-04-30,55,,,Foundation,Application,Mishra,false
+FH-1-072,Operations Management Associate,Woman,North,Chandigarh,Marathi,29,173,70,MBA / PGDM,Manufacturing,Customer Operations Analyst,2026-04-02,58,61,53,Proficient,Interview,Nair,false
+FH-1-234,Operations Management Associate,Man,East,Ranchi,Odia,27,174,48,MCom,Manufacturing,Process Associate,2026-04-14,93,71,77,Advanced,Hired,Reddy,true
+FH-1-124,Operations Management Associate,Man,West,Surat,Not disclosed,35,172,81,BA Economics,Logistics,Branch Executive,2026-04-17,71,65,72,Proficient,Interview,Gupta,false
+FH-1-081,Operations Management Associate,Woman,West,Mumbai,Marathi,24,168,0,BBA,,,2026-04-22,65,69,57,Proficient,Interview,Mishra,false
+FH-1-143,Operations Management Associate,Man,South,Coimbatore,Gujarati,24,177,16,BCom,Healthcare,Project Coordinator,2026-04-10,78,,,Advanced,Application,Nair,false
+FH-1-104,Operations Management Associate,Woman,East,Patna,Hindi-speaking,28,163,19,MBA / PGDM,Logistics,Operations Coordinator,2026-04-11,67,92,64,Proficient,Interview,Shah,false
+FH-1-074,Operations Management Associate,Woman,East,Bhubaneswar,Multiple or other,22,181,12,BSc,Manufacturing,Quality Analyst,2026-04-13,45,53,,Foundation,Work sample,Patel,false
+FH-1-166,Operations Management Associate,Man,South,Coimbatore,Kannada,30,178,47,MBA / PGDM,Financial services,Quality Analyst,2026-04-29,79,68,51,Advanced,Hired,Banerjee,true
+FH-1-018,Operations Management Associate,Woman,East,Guwahati,Bengali,26,164,22,BBA,Financial services,Customer Operations Analyst,2026-04-27,39,,,Foundation,Application,Mukherjee,false
+FH-1-035,Operations Management Associate,Woman,East,Kolkata,Odia,37,178,135,BE / BTech,Hospitality,Process Associate,2026-04-08,76,49,60,Advanced,Interview,Gupta,false
+FH-1-197,Operations Management Associate,Man,South,Visakhapatnam,Not disclosed,29,171,68,BBA,Logistics,Team Lead,2026-04-01,81,69,55,Advanced,Hired,Banerjee,true
+FH-1-047,Operations Management Associate,Woman,West,Ahmedabad,Gujarati,22,159,7,BCom,Manufacturing,Operations Coordinator,2026-04-07,50,49,44,Foundation,Interview,Gupta,false
+FH-1-220,Operations Management Associate,Man,East,Ranchi,Odia,31,175,17,MCom,Logistics,Operations Coordinator,2026-04-07,62,65,68,Proficient,Interview,Reddy,false
+FH-1-105,Operations Management Associate,Woman,North,Noida,Not disclosed,24,162,0,MCom,,,2026-04-28,53,,,Foundation,Application,Singh,false
+FH-1-228,Operations Management Associate,Man,West,Pune,Not disclosed,25,167,17,BE / BTech,Logistics,Operations Coordinator,2026-04-27,74,68,67,Advanced,Interview,Mishra,false
+FH-1-116,Operations Management Associate,Woman,North,Delhi,Punjabi,28,159,23,MBA / PGDM,Retail,Customer Operations Analyst,2026-04-13,58,76,,Proficient,Work sample,Dutta,false
+FH-1-215,Operations Management Associate,Woman,North,Jaipur,Punjabi,30,170,53,BE / BTech,Retail,Process Associate,2026-04-10,65,63,46,Proficient,Interview,Sharma,false
+FH-1-012,Operations Management Associate,Man,North,Lucknow,Punjabi,39,170,151,BBA,Hospitality,Process Associate,2026-04-24,55,42,,Foundation,Work sample,Banerjee,false
+FH-1-122,Operations Management Associate,Woman,West,Ahmedabad,Marathi,28,168,49,BCom,Retail,Customer Operations Analyst,2026-04-08,93,76,68,Advanced,Offer,Reddy,false
+FH-1-185,Operations Management Associate,Man,West,Panaji,Telugu,35,174,107,BE / BTech,Manufacturing,Team Lead,2026-04-09,34,,,Foundation,Application,Bhat,false
+FH-1-026,Operations Management Associate,Woman,South,Kochi,Not disclosed,27,161,0,MCom,,,2026-04-23,51,,,Foundation,Application,Venkataraman,false
+FH-1-188,Operations Management Associate,Man,East,Patna,Telugu,23,,24,BE / BTech,IT services,Operations Coordinator,2026-04-28,89,86,63,Advanced,Hired,Gupta,true
+FH-1-212,Operations Management Associate,Man,North,Chandigarh,Gujarati,29,,11,BCom,Manufacturing,Supply Chain Analyst,2026-04-16,71,62,65,Proficient,Interview,Reddy,false
+FH-1-106,Operations Management Associate,Man,West,Ahmedabad,Punjabi,26,184,51,BBA,Logistics,Process Associate,2026-04-24,60,59,67,Proficient,Interview,Kadam,false
+FH-1-066,Operations Management Associate,Woman,East,Bhubaneswar,Odia,31,169,66,MBA / PGDM,Financial services,Team Lead,2026-04-04,55,53,52,Foundation,Interview,Singh,false
+FH-1-235,Operations Management Associate,Woman,East,Cuttack,Bengali,27,162,47,BE / BTech,Retail,Process Associate,2026-04-25,45,,,Foundation,Application,Sharma,false
+FH-1-001,Operations Management Associate,Man,South,Hyderabad,Malayali,25,177,9,MBA / PGDM,Retail,Customer Operations Analyst,2026-04-18,35,,,Foundation,Application,Patel,false
+FH-1-131,Operations Management Associate,Man,East,Kolkata,Punjabi,32,167,67,BCom,Logistics,Supply Chain Analyst,2026-04-22,52,49,,Foundation,Work sample,Nair,false
+FH-1-208,Operations Management Associate,Woman,South,Kochi,Marathi,24,160,12,MCom,Manufacturing,Branch Executive,2026-04-23,64,56,62,Proficient,Interview,Joshi,false
+FH-1-152,Operations Management Associate,Man,East,Siliguri,Bengali,28,167,0,MBA / PGDM,,,2026-04-14,64,69,74,Proficient,Hired,Naidu,true
+FH-1-014,Operations Management Associate,Woman,West,Vadodara,Tamil,24,146,0,BBA,,,2026-04-02,64,,,Proficient,Application,Sharma,false
+FH-1-063,Operations Management Associate,Man,South,Coimbatore,Malayali,30,173,84,BE / BTech,Manufacturing,Project Coordinator,2026-04-25,66,70,59,Proficient,Hired,Patel,true
+FH-1-142,Operations Management Associate,Woman,East,Guwahati,Kannada,30,158,52,MBA / PGDM,Logistics,Operations Coordinator,2026-04-28,62,55,54,Proficient,Interview,Menon,false
+FH-1-171,Operations Management Associate,Man,West,Surat,Bengali,24,165,11,MBA / PGDM,Manufacturing,Process Associate,2026-04-11,94,71,68,Advanced,Hired,Shetty,true
+FH-1-225,Operations Management Associate,Man,South,Chennai,Malayali,26,189,47,BE / BTech,Financial services,Process Associate,2026-04-25,61,56,53,Proficient,Interview,Kulkarni,false
+FH-1-032,Operations Management Associate,Woman,West,Vadodara,Marathi,31,159,65,BBA,Retail,Customer Operations Analyst,2026-04-07,64,55,75,Proficient,Interview,Banerjee,false
+FH-1-003,Operations Management Associate,Woman,West,Surat,Malayali,32,170,72,BE / BTech,IT services,Process Associate,2026-04-12,88,80,53,Advanced,Hired,Gupta,true
+FH-1-019,Operations Management Associate,Man,East,Patna,Multiple or other,28,182,39,BCom,IT services,Supply Chain Analyst,2026-04-21,71,44,57,Proficient,Interview,Singh,false
+FH-1-205,Operations Management Associate,Woman,North,Dehradun,Tamil,28,176,32,BCom,IT services,Branch Executive,2026-04-28,60,55,,Proficient,Work sample,Sharma,false
+FH-1-177,Operations Management Associate,Woman,South,Hyderabad,Malayali,26,161,40,BSc,Hospitality,Process Associate,2026-04-05,59,56,57,Proficient,Interview,Gupta,false
+FH-1-189,Operations Management Associate,Woman,East,Guwahati,Odia,31,181,44,BCom,Manufacturing,Process Associate,2026-04-12,76,78,77,Advanced,Hired,Reddy,true
+FH-1-232,Operations Management Associate,Woman,East,Kolkata,Odia,24,173,15,BCom,Retail,Process Associate,2026-04-15,51,35,,Foundation,Work sample,Singh,false
+FH-1-011,Operations Management Associate,Man,North,Delhi,Punjabi,29,175,39,BCom,Manufacturing,Operations Coordinator,2026-04-16,58,,,Proficient,Application,Nair,false
+FH-1-140,Operations Management Associate,Man,South,Chennai,Not disclosed,27,169,23,BA Economics,Retail,Supply Chain Analyst,2026-04-28,68,66,66,Proficient,Interview,Gupta,false
+FH-1-178,Operations Management Associate,Man,South,Kochi,Tamil,27,165,72,BE / BTech,Financial services,Operations Coordinator,2026-04-29,69,80,71,Proficient,Hired,Deshmukh,true
+FH-1-144,Operations Management Associate,Woman,North,Lucknow,Multiple or other,25,156,25,BBA,IT services,Supply Chain Analyst,2026-04-09,78,59,88,Advanced,Hired,Sharma,true
+FH-1-150,Operations Management Associate,Man,South,Chennai,Kannada,28,177,30,MBA / PGDM,Retail,Branch Executive,2026-04-23,46,,,Foundation,Application,Patel,false
+FH-1-038,Operations Management Associate,Woman,North,Noida,Punjabi,26,152,60,BA Economics,Financial services,Process Associate,2026-04-09,72,72,67,Advanced,Hired,Bhatia,true
+FH-1-237,Operations Management Associate,Man,North,Jaipur,Multiple or other,24,172,0,MBA / PGDM,,,2026-04-06,46,,,Foundation,Application,Kashyap,false
+FH-1-089,Operations Management Associate,Man,South,Kochi,Hindi-speaking,25,,44,BBA,Logistics,Supply Chain Analyst,2026-04-26,60,,,Proficient,Application,Tripathi,false
+FH-1-154,Operations Management Associate,Man,South,Madurai,Multiple or other,24,164,5,BA Economics,IT services,Operations Coordinator,2026-04-04,79,51,73,Advanced,Interview,Sharma,false
+FH-1-134,Operations Management Associate,Man,West,Nashik,Tamil,22,174,0,MBA / PGDM,,,2026-04-15,66,48,,Proficient,Work sample,Sharma,false
+FH-1-059,Operations Management Associate,Woman,South,Coimbatore,Not disclosed,24,178,25,BCom,Logistics,Process Associate,2026-04-04,91,83,,Advanced,Work sample,Nair,false
+FH-1-148,Operations Management Associate,Woman,South,Coimbatore,Odia,25,170,48,BCom,Manufacturing,Quality Analyst,2026-04-27,56,49,68,Foundation,Interview,Gupta,false
+FH-1-010,Operations Management Associate,Woman,North,Delhi,Gujarati,22,161,0,BSc,,,2026-04-09,51,51,55,Foundation,Interview,Patel,false
+FH-1-224,Operations Management Associate,Man,West,Mumbai,Gujarati,26,173,60,BBA,Logistics,Operations Coordinator,2026-04-22,99,56,57,Advanced,Hired,Singh,true
+FH-1-129,Operations Management Associate,Man,East,Kolkata,Telugu,27,178,45,BE / BTech,Logistics,Customer Operations Analyst,2026-04-20,62,57,63,Proficient,Interview,Kashyap,false
+FH-1-223,Operations Management Associate,Woman,South,Hyderabad,Gujarati,24,162,7,BE / BTech,Logistics,Branch Executive,2026-04-02,55,57,47,Foundation,Interview,Reddy,false
+FH-1-041,Operations Management Associate,Man,South,Hyderabad,Not disclosed,28,190,34,BE / BTech,IT services,Branch Executive,2026-04-20,43,,,Foundation,Application,Tripathi,false
+FH-1-091,Operations Management Associate,Woman,West,Vadodara,Multiple or other,30,163,11,MBA / PGDM,Retail,Process Associate,2026-04-16,37,,,Foundation,Application,Joshi,false
+FH-1-045,Operations Management Associate,Woman,North,Jaipur,Hindi-speaking,27,176,65,BBA,IT services,Process Associate,2026-04-06,67,63,70,Proficient,Hired,Banerjee,true
+FH-1-217,Operations Management Associate,Man,South,Mysuru,Tamil,24,174,36,BCom,Manufacturing,Project Coordinator,2026-04-06,54,,,Foundation,Application,Singh,false
+FH-1-125,Operations Management Associate,Man,South,Bengaluru,Telugu,27,170,72,BSc,Logistics,Team Lead,2026-04-21,60,57,52,Proficient,Interview,Kadam,false
+FH-1-055,Operations Management Associate,Woman,East,Patna,Bengali,28,159,46,MBA / PGDM,IT services,Supply Chain Analyst,2026-04-03,57,64,68,Foundation,Interview,Reddy,false
+FH-1-132,Operations Management Associate,Man,South,Madurai,Hindi-speaking,24,,22,BBA,Financial services,Supply Chain Analyst,2026-04-08,82,57,79,Advanced,Hired,Reddy,true
+FH-1-021,Operations Management Associate,Woman,West,Panaji,Marathi,28,159,53,BCom,Manufacturing,Project Coordinator,2026-04-03,38,,,Foundation,Application,Menon,false
+FH-1-101,Operations Management Associate,Man,West,Surat,Kannada,23,,0,BSc,,,2026-04-11,36,,,Foundation,Application,Yadav,false
+FH-1-006,Operations Management Associate,Man,South,Bengaluru,Tamil,39,173,112,BE / BTech,Financial services,Customer Operations Analyst,2026-04-12,70,49,,Proficient,Work sample,Gupta,false
+FH-1-005,Operations Management Associate,Man,North,Kanpur,Punjabi,21,,0,MCom,,,2026-04-15,67,77,75,Proficient,Hired,Tripathi,true
+FH-1-200,Operations Management Associate,Woman,West,Mumbai,Gujarati,42,159,156,MBA / PGDM,Logistics,Supply Chain Analyst,2026-04-23,78,88,54,Advanced,Interview,Singh,false
+FH-1-219,Operations Management Associate,Man,North,Kanpur,Punjabi,25,171,32,BBA,Financial services,Supply Chain Analyst,2026-04-22,64,47,,Proficient,Work sample,Sharma,false
+FH-1-182,Operations Management Associate,Woman,South,Kochi,Tamil,27,147,47,BSc,Retail,Branch Executive,2026-04-04,66,42,,Proficient,Work sample,Sharma,false
+FH-1-065,Operations Management Associate,Man,West,Ahmedabad,Bengali,25,178,5,MCom,Retail,Branch Executive,2026-04-04,30,,,Foundation,Application,Banerjee,false
+FH-1-096,Operations Management Associate,Woman,East,Guwahati,Tamil,34,163,69,MBA / PGDM,Financial services,Process Associate,2026-04-28,82,99,99,Advanced,Hired,Wagh,true
+FH-1-064,Operations Management Associate,Man,South,Chennai,Kannada,33,173,87,BBA,Retail,Operations Coordinator,2026-04-24,43,53,,Foundation,Work sample,Patel,false
+FH-1-016,Operations Management Associate,Man,South,Hyderabad,Tamil,25,178,41,BA Economics,Retail,Project Coordinator,2026-04-23,67,84,55,Proficient,Interview,Patel,false
+FH-1-181,Operations Management Associate,Man,West,Mumbai,Gujarati,27,183,0,MBA / PGDM,,,2026-04-29,59,25,,Proficient,Work sample,Gupta,false
+FH-1-209,Operations Management Associate,Woman,West,Ahmedabad,Marathi,27,165,72,BE / BTech,Logistics,Supply Chain Analyst,2026-04-26,54,46,,Foundation,Work sample,Nair,false
+FH-1-146,Operations Management Associate,Woman,North,Jaipur,Punjabi,30,,60,BBA,Financial services,Team Lead,2026-04-09,79,72,57,Advanced,Interview,Nanda,false
+FH-1-202,Operations Management Associate,Man,South,Coimbatore,Not disclosed,38,168,129,MCom,Financial services,Supply Chain Analyst,2026-04-22,87,86,66,Advanced,Offer,Banerjee,false
+FH-1-210,Operations Management Associate,Man,South,Kochi,Multiple or other,34,,72,MBA / PGDM,Logistics,Project Coordinator,2026-04-09,81,48,73,Advanced,Interview,Sharma,false
+FH-1-080,Operations Management Associate,Woman,South,Kochi,Not disclosed,36,159,117,BCom,Manufacturing,Process Associate,2026-04-30,83,70,65,Advanced,Hired,Banerjee,true
+FH-1-056,Operations Management Associate,Man,West,Ahmedabad,Multiple or other,26,180,41,BCom,Manufacturing,Branch Executive,2026-04-18,55,57,32,Foundation,Interview,Sharma,false
+FH-1-039,Operations Management Associate,Woman,North,Dehradun,Telugu,21,164,0,MBA / PGDM,,,2026-04-03,73,55,,Advanced,Work sample,Balan,false
+FH-1-027,Operations Management Associate,Woman,North,Lucknow,Tamil,22,165,0,BE / BTech,,,2026-04-09,49,70,,Foundation,Work sample,Patel,false
+FH-1-201,Operations Management Associate,Woman,South,Chennai,Kannada,37,,108,MBA / PGDM,IT services,Supply Chain Analyst,2026-04-13,78,61,,Advanced,Work sample,Desai,false
+FH-1-062,Operations Management Associate,Man,North,Lucknow,Malayali,26,,34,BE / BTech,Manufacturing,Supply Chain Analyst,2026-04-28,66,61,60,Proficient,Interview,Balan,false
+FH-1-227,Operations Management Associate,Woman,West,Mumbai,Malayali,25,162,9,BE / BTech,Retail,Process Associate,2026-04-24,54,,,Foundation,Application,Sharma,false
+FH-1-095,Operations Management Associate,Man,West,Pune,Gujarati,23,176,0,MCom,,,2026-04-22,69,60,60,Proficient,Hired,Wagh,true
+FH-1-058,Operations Management Associate,Man,West,Nashik,Gujarati,24,180,36,BE / BTech,Retail,Process Associate,2026-04-20,79,70,70,Advanced,Hired,Reddy,true
+FH-1-139,Operations Management Associate,Woman,West,Surat,Gujarati,30,170,62,MBA / PGDM,Financial services,Supply Chain Analyst,2026-04-09,64,40,,Proficient,Work sample,Mukherjee,false
+FH-1-167,Operations Management Associate,Man,North,Jaipur,Hindi-speaking,23,,0,MBA / PGDM,,,2026-04-22,56,54,,Foundation,Work sample,Gupta,false
+FH-1-068,Operations Management Associate,Man,North,Chandigarh,Kannada,26,174,36,MCom,Retail,Process Associate,2026-04-25,83,,,Advanced,Application,Wagh,false
+FH-1-133,Operations Management Associate,Not disclosed,North,Gurugram,Punjabi,26,164,18,BE / BTech,Financial services,Project Coordinator,2026-04-18,57,,,Foundation,Application,Singh,false
+FH-1-155,Operations Management Associate,Woman,North,Jaipur,Telugu,26,153,0,BBA,,,2026-04-29,67,,,Proficient,Application,Chauhan,false
+FH-1-135,Operations Management Associate,Woman,North,Chandigarh,Hindi-speaking,43,152,176,BE / BTech,Healthcare,Operations Coordinator,2026-04-23,80,66,70,Advanced,Hired,Saxena,true
+FH-1-088,Operations Management Associate,Woman,North,Lucknow,Hindi-speaking,32,167,38,BCom,Manufacturing,Branch Executive,2026-04-17,44,39,,Foundation,Work sample,Banerjee,false
+FH-1-078,Operations Management Associate,Woman,East,Bhubaneswar,Marathi,39,165,129,MBA / PGDM,Manufacturing,Customer Operations Analyst,2026-04-29,69,,,Proficient,Application,Gupta,false
+FH-1-002,Operations Management Associate,Woman,North,Delhi,Punjabi,32,170,88,BCom,Retail,Supply Chain Analyst,2026-04-16,80,67,74,Advanced,Interview,Singh,false
+FH-1-054,Operations Management Associate,Woman,North,Noida,Kannada,29,150,71,BCom,Retail,Quality Analyst,2026-04-02,63,,,Proficient,Application,Singh,false
+FH-1-017,Operations Management Associate,Woman,East,Durgapur,Bengali,26,164,54,BBA,Financial services,Customer Operations Analyst,2026-04-01,74,66,64,Advanced,Hired,Sharma,true
+FH-1-015,Operations Management Associate,Man,West,Ahmedabad,Punjabi,30,177,60,MCom,Logistics,Operations Coordinator,2026-04-10,57,59,,Foundation,Work sample,Mukherjee,false
+FH-1-198,Operations Management Associate,Man,South,Kochi,Telugu,28,170,59,BE / BTech,Retail,Customer Operations Analyst,2026-04-23,63,55,67,Proficient,Interview,Menon,false
+FH-1-160,Operations Management Associate,Man,West,Ahmedabad,Marathi,36,171,109,BE / BTech,Healthcare,Project Coordinator,2026-04-05,64,54,51,Proficient,Interview,Reddy,false
+FH-1-149,Operations Management Associate,Man,South,Chennai,Telugu,24,172,0,BE / BTech,,,2026-04-28,68,62,81,Proficient,Hired,Sharma,true
+FH-1-033,Operations Management Associate,Woman,North,Noida,Marathi,22,166,9,BCom,Financial services,Process Associate,2026-04-29,58,56,71,Proficient,Interview,Nair,false
+FH-1-061,Operations Management Associate,Woman,North,Noida,Punjabi,26,161,15,MBA / PGDM,Financial services,Quality Analyst,2026-04-28,46,56,59,Foundation,Interview,Patel,false
+FH-1-076,Operations Management Associate,Woman,North,Dehradun,Tamil,28,171,18,BCom,Logistics,Quality Analyst,2026-04-06,51,68,61,Foundation,Interview,Banerjee,false
+FH-1-008,Operations Management Associate,Woman,West,Nashik,Marathi,31,157,47,BSc,IT services,Supply Chain Analyst,2026-04-06,77,57,63,Advanced,Hired,Gupta,true
+FH-1-159,Operations Management Associate,Man,North,Delhi,Hindi-speaking,28,168,9,BBA,Financial services,Customer Operations Analyst,2026-04-10,77,57,66,Advanced,Hired,Singh,true
+FH-1-172,Operations Management Associate,Man,East,Ranchi,Hindi-speaking,27,170,27,BE / BTech,Healthcare,Operations Coordinator,2026-04-22,73,77,65,Advanced,Hired,Nair,true
+FH-1-053,Operations Management Associate,Woman,West,Ahmedabad,Punjabi,24,161,35,BE / BTech,Logistics,Supply Chain Analyst,2026-04-23,57,52,79,Foundation,Interview,Singh,false
+FH-1-194,Operations Management Associate,Woman,North,Noida,Odia,29,159,64,BCom,Logistics,Operations Coordinator,2026-04-03,66,66,,Proficient,Work sample,Nair,false
+FH-1-193,Operations Management Associate,Woman,East,Cuttack,Tamil,26,,23,BSc,Logistics,Branch Executive,2026-04-13,67,67,65,Proficient,Hired,Patel,true
+FH-1-114,Operations Management Associate,Man,East,Patna,Odia,29,177,73,BBA,Retail,Customer Operations Analyst,2026-04-23,60,54,,Proficient,Work sample,Gupta,false
+FH-1-199,Operations Management Associate,Man,North,Delhi,Marathi,44,,166,BSc,Logistics,Customer Operations Analyst,2026-04-24,72,57,50,Advanced,Interview,Sharma,false
+FH-1-164,Operations Management Associate,Man,West,Mumbai,Bengali,26,177,11,BSc,Manufacturing,Branch Executive,2026-04-29,50,52,,Foundation,Work sample,Gupta,false
+FH-1-203,Operations Management Associate,Woman,East,Patna,Odia,29,177,67,BBA,Retail,Team Lead,2026-04-30,44,,,Foundation,Application,Gupta,false
+FH-1-107,Operations Management Associate,Man,West,Surat,Marathi,24,173,3,MCom,,,2026-04-27,47,,,Foundation,Application,Patel,false
+FH-1-022,Operations Management Associate,Woman,East,Kolkata,Bengali,30,171,34,MBA / PGDM,Financial services,Project Coordinator,2026-04-16,38,,,Foundation,Application,Gupta,false
+FH-1-153,Operations Management Associate,Woman,West,Vadodara,Hindi-speaking,27,147,4,BCom,,,2026-04-17,67,54,72,Proficient,Interview,Reddy,false
+FH-1-086,Operations Management Associate,Man,East,Siliguri,Hindi-speaking,30,,59,MBA / PGDM,Retail,Quality Analyst,2026-04-20,69,58,72,Proficient,Interview,Subramanian,false
+FH-1-157,Operations Management Associate,Man,South,Bengaluru,Telugu,25,179,19,MCom,Financial services,Operations Coordinator,2026-04-03,73,58,82,Advanced,Hired,Kashyap,true
+FH-1-109,Operations Management Associate,Man,North,Chandigarh,Punjabi,28,,66,BE / BTech,Healthcare,Customer Operations Analyst,2026-04-14,71,67,61,Proficient,Interview,Prasad,false
+FH-1-179,Operations Management Associate,Man,North,Delhi,Hindi-speaking,32,167,88,BE / BTech,Retail,Team Lead,2026-04-03,53,69,54,Foundation,Interview,Ghosh,false
+FH-1-141,Operations Management Associate,Woman,East,Kolkata,Marathi,29,163,21,BE / BTech,Healthcare,Customer Operations Analyst,2026-04-23,51,51,,Foundation,Work sample,Patel,false
+FH-1-126,Operations Management Associate,Woman,West,Vadodara,Bengali,25,158,12,BCom,IT services,Process Associate,2026-04-14,59,65,66,Proficient,Interview,Nair,false
+FH-1-100,Operations Management Associate,Man,North,Noida,Not disclosed,29,,49,BE / BTech,Retail,Quality Analyst,2026-04-10,60,36,,Proficient,Work sample,Banerjee,false
+FH-1-036,Operations Management Associate,Woman,West,Pune,Bengali,26,,28,MBA / PGDM,Financial services,Project Coordinator,2026-04-26,58,,,Proficient,Application,Nair,false
+FH-1-233,Operations Management Associate,Woman,North,Chandigarh,Hindi-speaking,28,173,42,BBA,Healthcare,Process Associate,2026-04-19,54,69,62,Foundation,Interview,Reddy,false
+FH-1-007,Operations Management Associate,Man,North,Delhi,Kannada,27,,18,BBA,Financial services,Quality Analyst,2026-04-07,75,66,64,Advanced,Hired,Saxena,true
+FH-1-180,Operations Management Associate,Woman,North,Lucknow,Punjabi,25,154,0,MBA / PGDM,,,2026-04-14,71,52,60,Proficient,Interview,Gupta,false
+FH-1-229,Operations Management Associate,Man,East,Bhubaneswar,Odia,39,170,126,MBA / PGDM,Logistics,Customer Operations Analyst,2026-04-05,82,59,72,Advanced,Hired,Patel,true
+FH-1-051,Operations Management Associate,Woman,East,Patna,Odia,25,,22,BCom,IT services,Customer Operations Analyst,2026-04-06,76,62,52,Advanced,Interview,Patel,false
+FH-1-069,Operations Management Associate,Man,South,Bengaluru,Tamil,26,,0,BBA,,,2026-04-28,65,51,53,Proficient,Interview,Sharma,false
+FH-1-173,Operations Management Associate,Man,South,Chennai,Gujarati,27,187,48,MBA / PGDM,Healthcare,Operations Coordinator,2026-04-12,81,72,73,Advanced,Hired,Chatterjee,true
+FH-1-222,Operations Management Associate,Man,East,Kolkata,Malayali,29,177,96,BCom,IT services,Operations Coordinator,2026-04-22,50,49,,Foundation,Work sample,Banerjee,false
+FH-1-127,Operations Management Associate,Man,North,Delhi,Punjabi,32,174,89,BBA,Manufacturing,Team Lead,2026-04-27,62,60,50,Proficient,Interview,Reddy,false
+FH-1-163,Operations Management Associate,Woman,South,Visakhapatnam,Tamil,39,169,94,BSc,IT services,Supply Chain Analyst,2026-04-28,69,28,42,Proficient,Interview,Nair,false
+FH-1-025,Operations Management Associate,Woman,South,Coimbatore,Telugu,27,,26,BE / BTech,Hospitality,Supply Chain Analyst,2026-04-08,54,52,76,Foundation,Interview,Menon,false
+FH-1-040,Operations Management Associate,Woman,West,Mumbai,Hindi-speaking,28,157,52,MBA / PGDM,Retail,Process Associate,2026-04-04,71,71,68,Proficient,Interview,Patel,false
+FH-1-136,Operations Management Associate,Man,South,Coimbatore,Tamil,26,175,56,BCom,Hospitality,Project Coordinator,2026-04-18,60,,,Proficient,Application,Singh,false
+FH-1-231,Operations Management Associate,Woman,South,Hyderabad,Kannada,30,162,30,BA Economics,Healthcare,Process Associate,2026-04-02,61,63,82,Proficient,Hired,Venkataraman,true
+FH-1-186,Operations Management Associate,Woman,North,Chandigarh,Hindi-speaking,26,161,44,BE / BTech,IT services,Project Coordinator,2026-04-12,74,95,50,Advanced,Hired,Singh,true
+FH-1-128,Operations Management Associate,Woman,South,Coimbatore,Tamil,39,165,106,BSc,Healthcare,Process Associate,2026-04-28,85,54,93,Advanced,Hired,Jain,true
+FH-1-049,Operations Management Associate,Man,West,Panaji,Marathi,25,166,48,BA Economics,Hospitality,Quality Analyst,2026-04-11,65,76,58,Proficient,Hired,Reddy,true
+FH-1-023,Operations Management Associate,Man,East,Kolkata,Hindi-speaking,24,179,4,BE / BTech,,,2026-04-25,63,66,74,Proficient,Interview,Singh,false
+FH-1-204,Operations Management Associate,Woman,South,Coimbatore,Marathi,27,160,38,BSc,Logistics,Process Associate,2026-04-28,77,70,79,Advanced,Hired,Sharma,true
+FH-1-020,Operations Management Associate,Woman,North,Noida,Punjabi,25,,33,BCom,Hospitality,Process Associate,2026-04-10,78,99,62,Advanced,Hired,Nair,true
+FH-1-085,Operations Management Associate,Woman,South,Bengaluru,Telugu,37,162,107,BE / BTech,IT services,Project Coordinator,2026-04-13,82,75,71,Advanced,Offer,Nair,false
+FH-1-034,Operations Management Associate,Man,South,Hyderabad,Not disclosed,30,175,87,BE / BTech,Logistics,Branch Executive,2026-04-09,63,43,,Proficient,Work sample,Mukherjee,false
+FH-1-083,Operations Management Associate,Man,West,Mumbai,Marathi,24,168,36,BE / BTech,IT services,Customer Operations Analyst,2026-04-26,50,64,,Foundation,Work sample,Sharma,false
+FH-1-187,Operations Management Associate,Woman,South,Kochi,Telugu,26,165,29,BBA,Financial services,Process Associate,2026-04-20,64,82,72,Proficient,Hired,Singh,true
+FH-1-165,Operations Management Associate,Man,South,Bengaluru,Malayali,25,173,32,BBA,Retail,Process Associate,2026-04-02,68,56,,Proficient,Work sample,Yadav,false
+FH-1-195,Operations Management Associate,Woman,South,Bengaluru,Telugu,28,164,36,MBA / PGDM,Manufacturing,Process Associate,2026-04-24,54,53,55,Foundation,Interview,Nair,false
+FH-1-147,Operations Management Associate,Man,West,Ahmedabad,Gujarati,27,164,32,BSc,Financial services,Process Associate,2026-04-26,72,63,,Advanced,Work sample,Gupta,false
+FH-1-094,Operations Management Associate,Man,West,Pune,Gujarati,26,173,29,BA Economics,IT services,Quality Analyst,2026-04-13,59,,,Proficient,Application,Dutta,false
+FH-1-221,Operations Management Associate,Woman,North,Chandigarh,Hindi-speaking,29,164,29,BBA,Retail,Customer Operations Analyst,2026-04-28,69,64,80,Proficient,Interview,Gupta,false
+FH-1-037,Operations Management Associate,Man,South,Bengaluru,Tamil,24,160,0,BCom,,,2026-04-17,70,57,54,Proficient,Offer,Gupta,false
+FH-1-123,Operations Management Associate,Man,South,Madurai,Kannada,33,169,45,MBA / PGDM,Retail,Customer Operations Analyst,2026-04-12,72,86,74,Advanced,Hired,Gupta,true
+FH-1-176,Operations Management Associate,Woman,North,Lucknow,Punjabi,24,158,27,BBA,Logistics,Process Associate,2026-04-15,60,,,Proficient,Application,Balan,false
+FH-1-070,Operations Management Associate,Woman,South,Chennai,Marathi,25,162,4,MBA / PGDM,,,2026-04-14,78,,,Advanced,Application,Nair,false
+FH-1-075,Operations Management Associate,Woman,West,Pune,Gujarati,28,165,34,BE / BTech,Manufacturing,Quality Analyst,2026-04-20,64,44,89,Proficient,Hired,Singh,true
+FH-1-161,Operations Management Associate,Man,West,Panaji,Gujarati,25,,25,BBA,Hospitality,Operations Coordinator,2026-04-04,65,67,62,Proficient,Interview,Joshi,false
+FH-1-024,Operations Management Associate,Woman,East,Kolkata,Not disclosed,25,174,35,BA Economics,Retail,Supply Chain Analyst,2026-04-10,77,85,75,Advanced,Interview,Patel,false
+FH-1-190,Operations Management Associate,Woman,South,Hyderabad,Gujarati,30,177,60,BA Economics,Logistics,Team Lead,2026-04-01,76,91,73,Advanced,Hired,Sodhi,true
+FH-1-090,Operations Management Associate,Man,South,Bengaluru,Kannada,40,170,108,MCom,Manufacturing,Quality Analyst,2026-04-26,75,36,,Advanced,Work sample,Patel,false
+FH-1-013,Operations Management Associate,Man,North,Jaipur,Hindi-speaking,27,184,31,BCom,Manufacturing,Supply Chain Analyst,2026-04-21,67,52,60,Proficient,Hired,Ahluwalia,true
+FH-1-230,Operations Management Associate,Not disclosed,West,Pune,Not disclosed,37,167,122,BBA,Logistics,Quality Analyst,2026-04-22,63,,,Proficient,Application,Kadam,false
+FH-1-084,Operations Management Associate,Woman,North,Delhi,Punjabi,26,174,53,BBA,Logistics,Team Lead,2026-04-03,57,46,45,Foundation,Interview,Singh,false
+FH-1-216,Operations Management Associate,Man,North,Dehradun,Not disclosed,25,189,0,BCom,,,2026-04-01,46,50,,Foundation,Work sample,Reddy,false
+FH-1-121,Operations Management Associate,Man,South,Bengaluru,Tamil,32,178,55,BE / BTech,Manufacturing,Branch Executive,2026-04-21,63,,,Proficient,Application,Sodhi,false
+FH-1-046,Operations Management Associate,Woman,South,Bengaluru,Kannada,23,166,0,MBA / PGDM,,,2026-04-02,57,61,51,Foundation,Interview,Nanda,false
+FH-1-043,Operations Management Associate,Woman,North,Lucknow,Punjabi,25,154,48,BCom,Retail,Quality Analyst,2026-04-19,83,68,69,Advanced,Interview,Kapoor,false
+FH-1-151,Operations Management Associate,Man,West,Mumbai,Gujarati,38,169,106,MBA / PGDM,IT services,Operations Coordinator,2026-04-29,75,70,64,Advanced,Interview,Patel,false
+FH-1-184,Operations Management Associate,Not disclosed,West,Surat,Gujarati,23,162,0,BE / BTech,,,2026-04-13,66,45,59,Proficient,Interview,Nair,false
+FH-1-218,Operations Management Associate,Woman,East,Durgapur,Not disclosed,27,173,29,MBA / PGDM,Financial services,Project Coordinator,2026-04-27,57,,,Foundation,Application,Patel,false
+FH-1-130,Operations Management Associate,Man,West,Pune,Not disclosed,25,157,0,BCom,,,2026-04-24,60,50,75,Proficient,Interview,Nair,false
+FH-1-175,Operations Management Associate,Woman,North,Jaipur,Hindi-speaking,28,158,30,MBA / PGDM,Financial services,Process Associate,2026-04-09,78,67,58,Advanced,Hired,Singh,true
+FH-1-048,Operations Management Associate,Woman,North,Jaipur,Hindi-speaking,21,166,0,MBA / PGDM,,,2026-04-11,72,68,,Advanced,Work sample,Patel,false
+FH-1-004,Operations Management Associate,Man,East,Patna,Odia,25,167,11,BCom,Manufacturing,Quality Analyst,2026-04-03,65,54,55,Proficient,Hired,Reddy,true
+FH-1-111,Operations Management Associate,Woman,East,Kolkata,Hindi-speaking,32,162,89,BBA,Logistics,Operations Coordinator,2026-04-21,76,82,64,Advanced,Offer,Patel,false
+FH-1-099,Operations Management Associate,Man,East,Guwahati,Odia,23,181,24,BE / BTech,Logistics,Operations Coordinator,2026-04-22,52,49,53,Foundation,Interview,Banerjee,false
+FH-1-236,Operations Management Associate,Man,East,Siliguri,Malayali,25,169,24,MBA / PGDM,Financial services,Operations Coordinator,2026-04-05,69,52,34,Proficient,Interview,Reddy,false
+FH-1-087,Operations Management Associate,Man,South,Bengaluru,Odia,36,175,71,MBA / PGDM,Retail,Customer Operations Analyst,2026-04-12,81,63,68,Advanced,Hired,Patel,true
+FH-1-206,Operations Management Associate,Man,West,Pune,Odia,24,168,0,BSc,,,2026-04-03,78,65,48,Advanced,Interview,Zutshi,false
+FH-1-120,Operations Management Associate,Man,West,Mumbai,Not disclosed,23,183,24,BBA,Financial services,Project Coordinator,2026-04-22,62,59,41,Proficient,Interview,Mukherjee,false
+FH-1-028,Operations Management Associate,Woman,South,Coimbatore,Hindi-speaking,29,159,21,BE / BTech,Logistics,Operations Coordinator,2026-04-13,90,84,62,Advanced,Hired,Gupta,true
+FH-1-137,Operations Management Associate,Woman,West,Pune,Gujarati,25,182,34,BE / BTech,Logistics,Customer Operations Analyst,2026-04-23,67,75,44,Proficient,Interview,Gupta,false
+FH-1-108,Operations Management Associate,Man,South,Chennai,Kannada,24,166,12,BE / BTech,Logistics,Customer Operations Analyst,2026-04-24,73,78,64,Advanced,Hired,Saxena,true
+FH-1-169,Operations Management Associate,Woman,North,Jaipur,Not disclosed,26,151,13,MBA / PGDM,Hospitality,Branch Executive,2026-04-10,59,63,61,Proficient,Interview,Singh,false
+FH-1-067,Operations Management Associate,Woman,West,Pune,Not disclosed,23,160,24,BE / BTech,Financial services,Project Coordinator,2026-04-03,69,75,52,Proficient,Hired,Singh,true
+FH-1-174,Operations Management Associate,Woman,East,Kolkata,Odia,40,160,165,BE / BTech,Logistics,Branch Executive,2026-04-11,80,75,60,Advanced,Interview,Chauhan,false
+FH-1-113,Operations Management Associate,Woman,West,Ahmedabad,Hindi-speaking,25,,48,BE / BTech,Logistics,Process Associate,2026-04-09,68,69,74,Proficient,Interview,Sharma,false
+FH-1-117,Operations Management Associate,Man,North,Delhi,Punjabi,25,170,35,BE / BTech,Logistics,Branch Executive,2026-04-15,46,60,,Foundation,Work sample,Singh,false
+FH-1-110,Operations Management Associate,Woman,East,Kolkata,Hindi-speaking,21,163,0,MBA / PGDM,,,2026-04-17,74,58,75,Advanced,Hired,Pillai,true
+FH-1-156,Operations Management Associate,Woman,East,Ranchi,Punjabi,23,,14,BBA,Healthcare,Process Associate,2026-04-04,83,50,62,Advanced,Interview,Singh,false
