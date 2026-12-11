@@ -8,6 +8,7 @@ next-env.d.ts
 /playwright-report/
 /test-results/
 /temp/
+/.fairhire/
 /FairHire_survey_125.csv
 /FairHire_Analysis.ipynb
 .ipynb_checkpoints/

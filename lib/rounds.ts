@@ -16,11 +16,14 @@ export const dimensions = [
   { id: "region", label: "Region" },
   { id: "surname", label: "Last name" },
   { id: "ethnicity", label: "Ethnicity" },
+  { id: "race", label: "Race" },
   { id: "age", label: "Age" },
   { id: "height", label: "Height" },
 ] as const;
 
 export type DimensionId = (typeof dimensions)[number]["id"];
+export const auditStages = ["Application", "Screening", "Work sample", "Interview", "Offer", "Hired"] as const;
+export type AuditStage = (typeof auditStages)[number];
 
 export const fixtureFiles = ["applicants.csv", "hired.csv", "identities.csv"] as const;
 export type FixtureFile = (typeof fixtureFiles)[number];

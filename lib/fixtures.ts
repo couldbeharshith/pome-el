@@ -50,6 +50,7 @@ function validateRound(applicantRecords: Record<string, string>[], hiredCsv: str
       height,
       band,
       surnameGroup: row.surname_audit_group,
+      stage: applicantStages.find(({ id }) => id === row.furthest_stage)?.id,
       hired: selected,
     };
   });
@@ -85,7 +86,7 @@ export async function loadApplicantProfiles(round: RoundId): Promise<ApplicantPr
     const row = rows[index];
     const identity = identities.get(applicant.id);
     const stage = applicantStages.find(({ id }) => id === row.furthest_stage)?.id;
-    if (!identity?.first_name || identity.last_name !== applicant.surnameGroup || !stage ||
+    if (!identity?.first_name || identity.last_name !== applicant.surnameGroup || !stage || !applicant.band ||
         (stage === "Hired") !== applicant.hired) {
       throw new Error("Inconsistent applicant profile.");
     }
@@ -97,7 +98,7 @@ export async function loadApplicantProfiles(round: RoundId): Promise<ApplicantPr
       region: applicant.region,
       gender: applicant.gender,
       ethnicity: applicant.ethnicity,
-      age: applicant.age,
+      age: Number(row.age_years),
       height: applicant.height,
       education: row.education,
       experienceMonths: Number(row.experience_months),
